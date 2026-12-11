@@ -3,8 +3,8 @@ class Wjtest < Formula
 
   desc "Run your software on fresh Linux, Windows and macOS containers and VMs"
   homepage "https://github.com/wheresjames/wjtest"
-  url "https://github.com/wheresjames/wjtest/releases/download/v1.0.0/wjtest-1.0.0.tar.gz"
-  sha256 "82e83b9c5252037e07b2b179f147dd1a713aa135b2d543d2f96a6df98d2fd1c5"
+  url "https://github.com/wheresjames/wjtest/releases/download/v1.0.1/wjtest-1.0.1.tar.gz"
+  sha256 "f9d1e2af95cc10db71a0dd3e57d00adea5f2ffa6984bf6ac360d0deecf391dc3"
   license "MIT"
   head "https://github.com/wheresjames/wjtest.git", branch: "master"
 
