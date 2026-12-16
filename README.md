@@ -1,6 +1,6 @@
 # wheresjames/tap
 
-Homebrew formulae by wheresjames.
+Homebrew formulae by wheresjames: [wjtest](#wjtest) and [captionfx](#captionfx).
 
 ## wjtest
 
@@ -43,6 +43,28 @@ wjtest's data (`~/.local/share/wjtest`) and settings (`~/.config/wjtest`) stay, 
 `$(brew --prefix)/var/wjtest` (whether to put PySide6 back on a reinstall); remove them
 yourself if you want them gone.
 
+## captionfx
+
+[CaptionFX](https://github.com/wheresjames/captionfx) turns what the computer is playing into
+audio-reactive effects. On a Mac (macOS 14.4 or later) they run in a desktop widget and the
+menu bar:
+
+```sh
+brew install wheresjames/tap/captionfx
+captionfx &
+```
+
+It is built from source with Homebrew's Qt. The first start asks for permission to record
+system audio (System Settings > Privacy & Security > Screen & System Audio Recording), which
+CaptionFX analyses in memory and never stores or sends; its Settings can start it at login.
+
+### Upgrading and uninstalling
+
+```sh
+brew upgrade captionfx
+brew uninstall captionfx
+```
+
 ## License
 
-MIT, as wjtest.
+MIT, as wjtest and CaptionFX.

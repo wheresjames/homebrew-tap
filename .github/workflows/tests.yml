@@ -17,7 +17,7 @@ jobs:
   test-bot:
     strategy:
       matrix:
-        # wjtest's formula is macOS only (Apple silicon).
+        # Both formulae are macOS only (wjtest: Apple silicon; captionfx: macOS 14.4 or later).
         os: [ macos-26 ]
     runs-on: ${{ matrix.os }}
     permissions:
